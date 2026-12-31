@@ -1,0 +1,216 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Alish Nagarkoti | Portfolio</title>
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            scroll-behavior: smooth;
+        }
+
+        body {
+            font-family: Arial, sans-serif;
+            background: #f4f6f9;
+            color: #222;
+            line-height: 1.6;
+        }
+
+        header {
+            background: #14213d;
+            color: white;
+            padding: 20px 8%;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            flex-wrap: wrap;
+        }
+
+        nav a {
+            color: white;
+            text-decoration: none;
+            margin: 10px;
+        }
+
+        nav a:hover {
+            color: #fca311;
+        }
+
+        .hero {
+            background: #e5eaf2;
+            text-align: center;
+            padding: 90px 20px;
+        }
+
+        .hero h1 {
+            font-size: 40px;
+            color: #14213d;
+        }
+
+        .hero p {
+            margin: 15px 0;
+        }
+
+        .btn {
+            display: inline-block;
+            background: #14213d;
+            color: white;
+            padding: 12px 25px;
+            text-decoration: none;
+            border-radius: 5px;
+            margin-top: 15px;
+        }
+
+        section {
+            padding: 55px 10%;
+        }
+
+        h2 {
+            text-align: center;
+            color: #14213d;
+            margin-bottom: 25px;
+        }
+
+        .card {
+            background: white;
+            padding: 22px;
+            margin: 15px 0;
+            border-radius: 8px;
+            box-shadow: 0 2px 8px #00000012;
+        }
+
+        .skills {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: center;
+            gap: 12px;
+        }
+
+        .skills span {
+            background: #14213d;
+            color: white;
+            padding: 10px 18px;
+            border-radius: 5px;
+        }
+
+        footer {
+            background: #14213d;
+            color: white;
+            text-align: center;
+            padding: 20px;
+        }
+
+        @media(max-width: 600px) {
+            .hero h1 {
+                font-size: 30px;
+            }
+
+            header {
+                justify-content: center;
+                gap: 10px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+<header>
+    <h2 style="color:white; margin:0;">Alish Nagarkoti</h2>
+
+    <nav>
+        <a href="#home">Home</a>
+        <a href="#about">About</a>
+        <a href="#skills">Skills</a>
+        <a href="#projects">Projects</a>
+        <a href="#contact">Contact</a>
+    </nav>
+</header>
+
+<div class="hero" id="home">
+    <h1>Hello, I'm Alish Nagarkoti</h1>
+    <p>Networking and Cybersecurity Student</p>
+    <p>Interested in Network Security, Web Development
+       and Information Technology.</p>
+    <a href="#about" class="btn">Explore My Portfolio</a>
+</div>
+
+<section id="about">
+    <h2>About Me</h2>
+    <div class="card">
+        <p>
+            I am currently studying at Islington College,
+            with a focus on Computer Networking and Cybersecurity.
+            I am interested in learning about network infrastructure,
+            cybersecurity, web technologies and system administration.
+            I enjoy developing my technical skills through practical
+            projects and hands-on learning.
+        </p>
+    </div>
+</section>
+
+<section id="skills">
+    <h2>Technical Skills</h2>
+    <div class="skills">
+        <span>Computer Networking</span>
+        <span>Cybersecurity Basics</span>
+        <span>HTML</span>
+        <span>CSS</span>
+        <span>PHP</span>
+        <span>MySQL</span>
+        <span>cPanel</span>
+        <span>DNS Management</span>
+        <span>Wireshark</span>
+        <span>Cisco Packet Tracer</span>
+        <span>Linux Basics</span>
+    </div>
+</section>
+
+<section id="projects">
+    <h2>My Projects</h2>
+
+    <div class="card">
+        <h3>DNS-Based Threat Protection System</h3>
+        <p>
+            A cybersecurity project using Pi-hole to help block
+            malicious domains and analyze DNS traffic.
+        </p>
+    </div>
+
+    <div class="card">
+        <h3>Secure E-Voting System</h3>
+        <p>
+            A college project focused on facial verification,
+            network segmentation and secure vote management.
+        </p>
+    </div>
+
+    <div class="card">
+        <h3>IoT-Based Smart Parking System</h3>
+        <p>
+            A team project designed to improve car and bike
+            parking management using IoT technology.
+        </p>
+    </div>
+</section>
+
+<section id="contact">
+    <h2>Contact Me</h2>
+    <div class="card" style="text-align:center;">
+        <p>Email: YOUR_EMAIL@gmail.com</p>
+        <p>Location: Nepal</p>
+        <p>GitHub: Add your GitHub profile link</p>
+    </div>
+</section>
+
+<footer>
+    <p>&copy; 2026 Alish Nagarkoti. All Rights Reserved.</p>
+</footer>
+
+</body>
+</html>
